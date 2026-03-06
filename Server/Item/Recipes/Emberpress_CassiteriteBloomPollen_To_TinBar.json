@@ -1,0 +1,23 @@
+{
+  "Input": [
+    {
+      "ItemId": "Ingredient_CassiteriteBloom_Pollen",
+      "Quantity": 5
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Ingredient_Bar_Tin"
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Tin"
+  },
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "EmberPress"
+    }
+  ],
+  "TimeSeconds": 25
+}
