@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_AtlarusBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Atlarus" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Atlarus"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

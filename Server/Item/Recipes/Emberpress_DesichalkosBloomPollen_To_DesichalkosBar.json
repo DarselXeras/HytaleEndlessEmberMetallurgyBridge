@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_DesichalkosBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Desichalkos" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Desichalkos"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

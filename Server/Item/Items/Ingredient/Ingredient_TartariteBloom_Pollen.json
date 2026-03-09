@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.TartariteBloomPollen.name",
+    "Description": "DarselXBridge.Items.Ingredient.TartariteBloomPollen.description"
+  },
+  "Icon": "Icons/ItemsGenerated/CassiteriteBloomPollen_Icon.png",
+  "Categories": ["Items.Ingredients"],
+  "PlayerAnimationsId": "Item",
+  "Tags": { "Type": ["Ingredient"], "Family": ["TartariteBloom"] },
+  "DropOnDeath": true,
+  "Model": "Items/conductive_blossom_pollen.blockymodel",
+  "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png",
+  "Quality": "Legendary",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100
+}

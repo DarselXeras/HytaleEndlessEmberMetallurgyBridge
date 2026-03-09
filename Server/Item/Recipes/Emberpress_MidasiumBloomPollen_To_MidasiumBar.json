@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_MidasiumBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Midasium" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Midasium"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_NocturnumBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Nocturnum" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Nocturnum"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

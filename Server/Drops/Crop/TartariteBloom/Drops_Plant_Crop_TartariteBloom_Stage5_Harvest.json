@@ -1,0 +1,16 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Ingredient_TartariteBloom_Pollen",
+          "QuantityMin": 2,
+          "QuantityMax": 3
+        },
+        "Weight": 100
+      }
+    ]
+  }
+}

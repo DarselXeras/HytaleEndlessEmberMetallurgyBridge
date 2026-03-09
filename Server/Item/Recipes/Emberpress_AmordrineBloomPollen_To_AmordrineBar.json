@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_AmordrineBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Amordrine" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Amordrine"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

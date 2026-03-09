@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.NocturnumBloomPollen.name",
+    "Description": "DarselXBridge.Items.Ingredient.NocturnumBloomPollen.description"
+  },
+  "Icon": "Icons/ItemsGenerated/CassiteriteBloomPollen_Icon.png",
+  "Categories": ["Items.Ingredients"],
+  "PlayerAnimationsId": "Item",
+  "Tags": { "Type": ["Ingredient"], "Family": ["NocturnumBloom"] },
+  "DropOnDeath": true,
+  "Model": "Items/conductive_blossom_pollen.blockymodel",
+  "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png",
+  "Quality": "Epic",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100
+}

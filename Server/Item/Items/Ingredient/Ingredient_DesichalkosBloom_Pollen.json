@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.DesichalkosBloomPollen.name",
+    "Description": "DarselXBridge.Items.Ingredient.DesichalkosBloomPollen.description"
+  },
+  "Icon": "Icons/ItemsGenerated/CassiteriteBloomPollen_Icon.png",
+  "Categories": ["Items.Ingredients"],
+  "PlayerAnimationsId": "Item",
+  "Tags": { "Type": ["Ingredient"], "Family": ["DesichalkosBloom"] },
+  "DropOnDeath": true,
+  "Model": "Items/conductive_blossom_pollen.blockymodel",
+  "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100
+}

@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_EsospetBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Esospet" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Esospet"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

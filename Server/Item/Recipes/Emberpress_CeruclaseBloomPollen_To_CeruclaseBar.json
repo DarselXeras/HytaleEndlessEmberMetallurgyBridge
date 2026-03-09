@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_CeruclaseBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Ceruclase" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Ceruclase"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

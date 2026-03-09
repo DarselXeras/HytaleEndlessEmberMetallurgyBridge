@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_VyroxeresBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Vyroxeres" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Vyroxeres"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

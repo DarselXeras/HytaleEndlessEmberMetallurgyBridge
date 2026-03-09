@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_SanguiniteBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Sanguinite" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Sanguinite"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

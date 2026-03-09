@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.AtlarusBloomPollen.name",
+    "Description": "DarselXBridge.Items.Ingredient.AtlarusBloomPollen.description"
+  },
+  "Icon": "Icons/ItemsGenerated/CassiteriteBloomPollen_Icon.png",
+  "Categories": ["Items.Ingredients"],
+  "PlayerAnimationsId": "Item",
+  "Tags": { "Type": ["Ingredient"], "Family": ["AtlarusBloom"] },
+  "DropOnDeath": true,
+  "Model": "Items/conductive_blossom_pollen.blockymodel",
+  "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100
+}

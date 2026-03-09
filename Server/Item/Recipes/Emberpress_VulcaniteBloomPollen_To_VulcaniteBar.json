@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_VulcaniteBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Vulcanite" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Vulcanite"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

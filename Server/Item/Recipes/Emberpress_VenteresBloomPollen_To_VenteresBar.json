@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_VenteresBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Venteres" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Venteres"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}

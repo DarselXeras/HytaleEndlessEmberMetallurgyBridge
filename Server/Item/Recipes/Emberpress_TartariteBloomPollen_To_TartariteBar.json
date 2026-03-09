@@ -1,0 +1,15 @@
+{
+  "Input": [
+    { "ItemId": "Ingredient_TartariteBloom_Pollen", "Quantity": 5 }
+  ],
+  "Output": [
+    { "ItemId": "Ingredient_Bar_Tartarite" }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Bar_Tartarite"
+  },
+  "BenchRequirement": [
+    { "Type": "Processing", "Id": "EmberPress" }
+  ],
+  "TimeSeconds": 25
+}
