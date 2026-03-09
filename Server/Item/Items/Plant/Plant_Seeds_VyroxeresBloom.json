@@ -18,8 +18,8 @@
       ]
     }
   },
-  "Texture": "Resources/Plants/SeedBag_Textures/CassiteriteBloom.png",
-  "Icon": "Icons/ItemsGenerated/Plant_Seeds_CassiteriteBloom_Eternal.png",
+  "Texture": "Resources/Plants/SeedBag_Textures/VyroxeresBloom.png",
+  "Icon": "Icons/ItemsGenerated/Plant_Seeds_VyroxeresBloom_Eternal.png",
   "IconProperties": {
     "Scale": 0.715,
     "Translation": [0, -14.3],

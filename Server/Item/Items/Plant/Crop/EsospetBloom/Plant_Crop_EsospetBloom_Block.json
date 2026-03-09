@@ -8,13 +8,13 @@
     "CustomModelTexture": [{ "Texture": "Resources/Plants/Seeds_Textures/ConductiveBlossom.png", "Weight": 1 }],
     "State": {
       "Definitions": {
-        "Stage1": { "CustomModel": "Resources/Plants/OreBlossom_01.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage1" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
-        "Stage2": { "CustomModel": "Resources/Plants/OreBlossom_02.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Large", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage2" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
-        "Stage3": { "CustomModel": "Resources/Plants/OreBlossom_03.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage3" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
-        "Stage4": { "CustomModel": "Resources/Plants/OreBlossom_04.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage4" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
+        "Stage1": { "CustomModel": "Resources/Plants/OreBlossom_01.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/EsospetBloom/esospet_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage1" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
+        "Stage2": { "CustomModel": "Resources/Plants/OreBlossom_02.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/EsospetBloom/esospet_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Large", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage2" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
+        "Stage3": { "CustomModel": "Resources/Plants/OreBlossom_03.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/EsospetBloom/esospet_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage3" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
+        "Stage4": { "CustomModel": "Resources/Plants/OreBlossom_04.blockymodel", "CustomModelTexture": [{ "Texture": "Resources/Plants/EsospetBloom/esospet_bloom.png", "Weight": 1 }], "CustomModelScale": 0.5, "HitboxType": "Plant_Small", "Gathering": { "Soft": { "IsWeaponBreakable": false, "DropList": "Drops_Plant_Crop_EsospetBloom_Stage4" } }, "BlockParticleSetId": "Grass", "BlockSoundSetId": "Plant", "ParticleColor": "#f6ad55" },
         "StageFinal": {
           "CustomModel": "Resources/Plants/OreBlossom_05_Mid.blockymodel",
-          "CustomModelTexture": [{ "Texture": "Resources/Plants/CassiteriteBloom/cassiterite_bloom.png", "Weight": 1 }],
+          "CustomModelTexture": [{ "Texture": "Resources/Plants/EsospetBloom/esospet_bloom.png", "Weight": 1 }],
           "CustomModelScale": 0.5,
           "Effect": ["WindFractal"],
           "InteractionHint": "server.interactionHints.harvest",
@@ -56,5 +56,5 @@
     "CustomModelScale": 0.75,
     "ParticleColor": "#f6ad55"
   },
-  "Icon": "Icons/ItemsGenerated/Plant_Seeds_CassiteriteBloom_Eternal.png"
+  "Icon": "Icons/ItemsGenerated/Plant_Seeds_EsospetBloom_Eternal.png"
 }
