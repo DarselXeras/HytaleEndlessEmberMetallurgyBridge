@@ -1,0 +1,24 @@
+{
+  "Input": [
+    {
+      "Quantity": 1,
+      "ItemId": "Rock_Gem_Midasium"
+    }
+  ],
+  "Output": [
+    {
+      "Quantity": 5,
+      "ItemId": "Ingredient_Chunk_Midasium"
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Chunk_Midasium"
+  },
+  "BenchRequirement": [
+    {
+      "Id": "EmberPress",
+      "Type": "Processing"
+    }
+  ],
+  "TimeSeconds": 10
+}

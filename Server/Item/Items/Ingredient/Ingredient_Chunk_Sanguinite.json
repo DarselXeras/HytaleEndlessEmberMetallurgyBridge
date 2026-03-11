@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.ChunkSanguinite.name",
+    "Description": "DarselXBridge.Items.Ingredient.ChunkSanguinite.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Chunk_Sanguinite.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "Sanguinite"
+    ]
+  },
+  "DropOnDeath": true,
+  "Model": "Resources/Ingredients/OreNuggets.blockymodel",
+  "Texture": "Resources/Ingredients/sanguinite_chunks_texture.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 2.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -1
+    ]
+  }
+}

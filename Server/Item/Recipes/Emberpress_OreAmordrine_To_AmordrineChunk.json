@@ -1,0 +1,24 @@
+{
+  "Input": [
+    {
+      "Quantity": 1,
+      "ItemId": "Rock_Gem_Amordrine"
+    }
+  ],
+  "Output": [
+    {
+      "Quantity": 5,
+      "ItemId": "Ingredient_Chunk_Amordrine"
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Chunk_Amordrine"
+  },
+  "BenchRequirement": [
+    {
+      "Id": "EmberPress",
+      "Type": "Processing"
+    }
+  ],
+  "TimeSeconds": 10
+}

@@ -3,15 +3,36 @@
     "Name": "DarselXBridge.Items.Ingredient.VyroxeresBloomPollen.name",
     "Description": "DarselXBridge.Items.Ingredient.VyroxeresBloomPollen.description"
   },
-  "Icon": "Icons/ItemsGenerated/VyroxeresBloomPollen_Icon.png",
-  "Categories": ["Items.Ingredients"],
+  "Icon": "Icons/ItemsGenerated/Ingredient_VyroxeresBloom_Pollen.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
   "PlayerAnimationsId": "Item",
-  "Tags": { "Type": ["Ingredient"], "Family": ["VyroxeresBloom"] },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "VyroxeresBloom"
+    ]
+  },
   "DropOnDeath": true,
   "Model": "Items/conductive_blossom_pollen.blockymodel",
   "Texture": "Resources/Plants/VyroxeresBloom/vyroxeres_bloom.png",
   "Quality": "Legendary",
   "Scale": 1,
   "ItemLevel": 1,
-  "MaxStack": 100
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 1.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -3
+    ]
+  }
 }

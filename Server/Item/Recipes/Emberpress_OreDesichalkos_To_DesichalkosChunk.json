@@ -1,0 +1,24 @@
+{
+  "Input": [
+    {
+      "Quantity": 1,
+      "ItemId": "Rock_Gem_Desichalkos"
+    }
+  ],
+  "Output": [
+    {
+      "Quantity": 5,
+      "ItemId": "Ingredient_Chunk_Desichalkos"
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Chunk_Desichalkos"
+  },
+  "BenchRequirement": [
+    {
+      "Id": "EmberPress",
+      "Type": "Processing"
+    }
+  ],
+  "TimeSeconds": 10
+}

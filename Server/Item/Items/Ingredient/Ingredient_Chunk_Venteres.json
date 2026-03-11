@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.ChunkVenteres.name",
+    "Description": "DarselXBridge.Items.Ingredient.ChunkVenteres.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Chunk_Venteres.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "Venteres"
+    ]
+  },
+  "DropOnDeath": true,
+  "Model": "Resources/Ingredients/OreNuggets.blockymodel",
+  "Texture": "Resources/Ingredients/venteres_chunks_texture.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 2.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -1
+    ]
+  }
+}

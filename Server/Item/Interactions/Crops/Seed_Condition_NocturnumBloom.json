@@ -3,7 +3,7 @@
   "Matchers": [
     {
       "Block": {
-        "Id": "Soil_Mineral_Cultivated_MK2"
+        "Id": "Soil_Mineral_Cultivated_MK3"
       },
       "Face": "Up"
     }
@@ -12,7 +12,9 @@
     "Type": "Replace",
     "Var": "SeedId",
     "DefaultValue": {
-      "Interactions": ["Seed_Place"]
+      "Interactions": [
+        "Seed_Place"
+      ]
     }
   }
 }

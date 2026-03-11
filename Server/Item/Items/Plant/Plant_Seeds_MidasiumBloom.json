@@ -19,23 +19,51 @@
     }
   },
   "Texture": "Resources/Plants/SeedBag_Textures/MidasiumBloom.png",
-  "Icon": "Icons/ItemsGenerated/Plant_Seeds_MidasiumBloom_Eternal.png",
+  "Icon": "Icons/ItemsGenerated/Plant_Seeds_MidasiumBloom.png",
   "IconProperties": {
-    "Scale": 0.715,
-    "Translation": [0, -14.3],
-    "Rotation": [17, 45, 17]
+    "Scale": 1.1,
+    "Rotation": [
+      11,
+      29,
+      14
+    ],
+    "Translation": [
+      1,
+      -11
+    ]
   },
   "Recipe": {
     "Input": [
-      { "ItemId": "Ingredient_Chunk_Midasium", "Quantity": 20 },
-      { "ItemId": "Ingredient_Powder_DX_Mineral", "Quantity": 1 }
+      {
+        "ItemId": "Ingredient_Chunk_Midasium",
+        "Quantity": 20
+      },
+      {
+        "ItemId": "Ingredient_Powder_DX_AdvancedMineral",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Life_Essence_Concentrated",
+        "Quantity": 2
+      }
     ],
     "Output": [
-      { "ItemId": "Plant_Seeds_MidasiumBloom", "Quantity": 1 }
+      {
+        "ItemId": "Plant_Seeds_MidasiumBloom",
+        "Quantity": 1
+      }
     ],
-    "PrimaryOutput": { "ItemId": "Plant_Seeds_MidasiumBloom" },
+    "PrimaryOutput": {
+      "ItemId": "Plant_Seeds_MidasiumBloom"
+    },
     "BenchRequirement": [
-      { "Id": "Ember_Tinkerbench", "Categories": ["Ember_Tinkerbench_EmberGardening"], "RequiredTierLevel": 2 }
+      {
+        "Id": "Ember_Tinkerbench",
+        "Categories": [
+          "Ember_Tinkerbench_EmberGardening"
+        ],
+        "RequiredTierLevel": 2
+      }
     ],
     "TimeSeconds": 20,
     "KnowledgeRequired": false,

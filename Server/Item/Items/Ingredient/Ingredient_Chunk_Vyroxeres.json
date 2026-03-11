@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.ChunkVyroxeres.name",
+    "Description": "DarselXBridge.Items.Ingredient.ChunkVyroxeres.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Chunk_Vyroxeres.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "Vyroxeres"
+    ]
+  },
+  "DropOnDeath": true,
+  "Model": "Resources/Ingredients/OreNuggets.blockymodel",
+  "Texture": "Resources/Ingredients/vyroxeres_chunks_texture.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 2.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -1
+    ]
+  }
+}

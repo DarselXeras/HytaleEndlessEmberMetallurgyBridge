@@ -3,15 +3,36 @@
     "Name": "DarselXBridge.Items.Ingredient.VulcaniteBloomPollen.name",
     "Description": "DarselXBridge.Items.Ingredient.VulcaniteBloomPollen.description"
   },
-  "Icon": "Icons/ItemsGenerated/VulcaniteBloomPollen_Icon.png",
-  "Categories": ["Items.Ingredients"],
+  "Icon": "Icons/ItemsGenerated/Ingredient_VulcaniteBloom_Pollen.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
   "PlayerAnimationsId": "Item",
-  "Tags": { "Type": ["Ingredient"], "Family": ["VulcaniteBloom"] },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "VulcaniteBloom"
+    ]
+  },
   "DropOnDeath": true,
   "Model": "Items/conductive_blossom_pollen.blockymodel",
   "Texture": "Resources/Plants/VulcaniteBloom/vulcanite_bloom.png",
   "Quality": "Uncommon",
   "Scale": 1,
   "ItemLevel": 1,
-  "MaxStack": 100
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 1.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -3
+    ]
+  }
 }

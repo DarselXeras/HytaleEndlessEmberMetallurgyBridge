@@ -3,15 +3,36 @@
     "Name": "DarselXBridge.Items.Ingredient.CeruclaseBloomPollen.name",
     "Description": "DarselXBridge.Items.Ingredient.CeruclaseBloomPollen.description"
   },
-  "Icon": "Icons/ItemsGenerated/CeruclaseBloomPollen_Icon.png",
-  "Categories": ["Items.Ingredients"],
+  "Icon": "Icons/ItemsGenerated/Ingredient_CeruclaseBloom_Pollen.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
   "PlayerAnimationsId": "Item",
-  "Tags": { "Type": ["Ingredient"], "Family": ["CeruclaseBloom"] },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "CeruclaseBloom"
+    ]
+  },
   "DropOnDeath": true,
   "Model": "Items/conductive_blossom_pollen.blockymodel",
   "Texture": "Resources/Plants/CeruclaseBloom/ceruclase_bloom.png",
   "Quality": "Uncommon",
   "Scale": 1,
   "ItemLevel": 1,
-  "MaxStack": 100
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 1.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -3
+    ]
+  }
 }

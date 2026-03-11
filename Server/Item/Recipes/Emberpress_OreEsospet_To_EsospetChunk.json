@@ -1,0 +1,24 @@
+{
+  "Input": [
+    {
+      "Quantity": 1,
+      "ItemId": "Rock_Gem_Esospet"
+    }
+  ],
+  "Output": [
+    {
+      "Quantity": 5,
+      "ItemId": "Ingredient_Chunk_Esospet"
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Chunk_Esospet"
+  },
+  "BenchRequirement": [
+    {
+      "Id": "EmberPress",
+      "Type": "Processing"
+    }
+  ],
+  "TimeSeconds": 10
+}

@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "DarselXBridge.Items.Ingredient.ChunkDesichalkos.name",
+    "Description": "DarselXBridge.Items.Ingredient.ChunkDesichalkos.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Chunk_Desichalkos.png",
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ],
+    "Family": [
+      "Desichalkos"
+    ]
+  },
+  "DropOnDeath": true,
+  "Model": "Resources/Ingredients/OreNuggets.blockymodel",
+  "Texture": "Resources/Ingredients/desichalkos_chunks_texture.png",
+  "Quality": "Rare",
+  "Scale": 1,
+  "ItemLevel": 1,
+  "MaxStack": 100,
+  "IconProperties": {
+    "Scale": 2.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -1
+    ]
+  }
+}
